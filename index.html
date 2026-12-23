@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Bé Khám Phá 3 Tuổi — Tráo Thẻ, Nhận Biết &amp; Âm Thanh</title>
+  <meta name="description" content="25 chủ đề tráo thẻ tiếng Việt (663 thẻ SVG nguyên bản), 5 trò chơi nhận biết cho trẻ 3 tuổi không cần biết chữ và 88 âm thanh quanh bé với giọng đọc VieNeu-TTS." />
+  <meta name="theme-color" content="#f97316" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">🐣</span>
+      <div>
+        <div class="brand-title">Bé Khám Phá 3 Tuổi</div>
+        <div class="brand-sub">Tráo thẻ tiếng Việt · Chơi nhận biết · Âm thanh quanh bé</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="stat-pill" title="Tiến độ khám phá">
+        <span aria-hidden="true">⭐</span>
+        <span id="topProgress">0/25</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" role="tablist" aria-label="Chọn hoạt động cho bé">
+      <button class="tab-btn active" data-tab="cards" role="tab" aria-selected="true" type="button">🃏 Tráo Thẻ</button>
+      <button class="tab-btn" data-tab="games" role="tab" aria-selected="false" type="button">🎮 Chơi Nhận Biết</button>
+      <button class="tab-btn" data-tab="sounds" role="tab" aria-selected="false" type="button">🐾 Âm Thanh Quanh Bé</button>
+    </nav>
+
+    <!-- TAB 1: TRÁO THẺ (25 CHỦ ĐỀ) -->
+    <section class="panel" id="panelCards">
+      <div id="topicsBrowser">
+        <div class="filter-row" id="groupFilterRow" role="group" aria-label="Lọc nhóm chủ đề"></div>
+        <div class="topic-grid" id="topicGrid"></div>
+      </div>
+
+      <div id="flashcardStage" class="stage-box" hidden>
+        <div class="stage-head">
+          <button class="btn-soft" id="btnBackTopics" type="button">⬅️ Chủ đề</button>
+          <div class="stage-title-wrap">
+            <span class="stage-emoji" id="fcTopicEmoji">🐄</span>
+            <h2 id="fcTopicTitle">Động vật nuôi</h2>
+            <span class="stage-counter" id="fcCounter">1 / 15</span>
+          </div>
+          <div class="stage-actions">
+            <button class="btn-amber" id="btnAutoFlip" type="button">▶️ Tự tráo</button>
+            <button class="btn-green" id="btnPlayTopic" type="button">🎮 Chơi</button>
+          </div>
+        </div>
+
+        <div class="fc-viewer">
+          <button class="nav-circle" id="btnFcPrev" type="button" aria-label="Thẻ trước">◀</button>
+
+          <button class="fc-card" id="fcCardBtn" type="button" aria-label="Chạm để nghe đọc">
+            <div class="fc-img-wrap">
+              <img id="fcImg" alt="" />
+            </div>
+            <div class="fc-label-vi" id="fcLabelVi">Con mèo</div>
+            <div class="fc-tap-hint">🔊 Chạm vào hình để nghe lại</div>
+          </button>
+
+          <button class="nav-circle" id="btnFcNext" type="button" aria-label="Thẻ tiếp theo">▶</button>
+        </div>
+
+        <div class="fc-strip" id="fcStrip" aria-label="Danh sách thẻ trong chủ đề"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CHƠI NHẬN BIẾT (5 MINI-GAME 3 TUỔI) -->
+    <section class="panel" id="panelGames" hidden>
+      <div id="gamesMenu">
+        <div class="game-topic-bar">
+          <label for="gameTopicSelect">🎯 Chủ đề chơi:</label>
+          <select id="gameTopicSelect" class="topic-select"></select>
+        </div>
+        <div class="games-grid">
+          <button class="game-card g-blue" data-game="listen-pick" type="button">
+            <span class="game-icon">🔊</span>
+            <strong>Nghe &amp; Chạm Hình</strong>
+            <span>Nghe giọng đọc rồi chạm đúng 1 trong 4 hình to</span>
+          </button>
+          <button class="game-card g-pink" data-game="balloon-pop" type="button">
+            <span class="game-icon">🎈</span>
+            <strong>Đập Bóng Bay</strong>
+            <span>Chạm làm nổ bóng bay mang hình dễ thương</span>
+          </button>
+          <button class="game-card g-purple" data-game="shadow-match" type="button">
+            <span class="game-icon">🌑</span>
+            <strong>Tìm Bóng Sự Vật</strong>
+            <span>Nhìn chiếc bóng đen và tìm đúng hình tương ứng</span>
+          </button>
+          <button class="game-card g-green" data-game="memory-flip" type="button">
+            <span class="game-icon">🃏</span>
+            <strong>Lật Thẻ Trí Nhớ</strong>
+            <span>Lật mở tìm cặp hình giống nhau (4 hoặc 6 ô)</span>
+          </button>
+          <button class="game-card g-amber" data-game="count-5" type="button">
+            <span class="game-icon">🔢</span>
+            <strong>Đếm 1–5 Cùng Bé</strong>
+            <span>Chạm đếm từng hình và chọn số đúng từ 1 đến 5</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="gameStage" class="stage-box" hidden>
+        <div class="stage-head">
+          <button class="btn-soft" id="btnBackGames" type="button">⬅️ Trò chơi</button>
+          <div class="stage-title-wrap">
+            <h2 id="gameStageTitle">Nghe &amp; Chạm Hình</h2>
+            <span class="stage-counter" id="gameRoundBadge">Câu 1 / 5</span>
+          </div>
+          <button class="btn-amber" id="btnGameReplayAudio" type="button">🔊 Nghe lại</button>
+        </div>
+        <div id="gamePromptBanner" class="prompt-banner"></div>
+        <div id="gameArena" class="game-arena"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ÂM THANH QUANH BÉ (4 NHÓM · 88 ÂM THANH) -->
+    <section class="panel" id="panelSounds" hidden>
+      <div class="sound-head-bar">
+        <div class="sound-group-pills" id="soundGroupPills"></div>
+        <div class="sound-mode-switch" role="group" aria-label="Chế độ âm thanh">
+          <button class="mode-pill active" id="btnSoundExplore" type="button">🎧 Nghe khám phá</button>
+          <button class="mode-pill" id="btnSoundQuiz" type="button">❓ Nghe đoán hình</button>
+        </div>
+      </div>
+
+      <div id="soundExploreGrid" class="sound-grid"></div>
+
+      <div id="soundQuizStage" class="stage-box" hidden>
+        <div class="sound-quiz-top">
+          <button class="big-speaker-btn" id="btnSoundQuizPlay" type="button">
+            <span>🔊</span>
+            <small>Bấm nghe âm thanh</small>
+          </button>
+          <div class="sound-quiz-status" id="soundQuizStatus">Nghe xem tiếng gì nhé! (1 / 5)</div>
+        </div>
+        <div class="quiz-grid-4" id="soundQuizChoices"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./src/app.js?v=1"></script>
+</body>
+</html>

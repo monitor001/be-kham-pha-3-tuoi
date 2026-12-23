@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect x="28" y="14" width="144" height="122" rx="28" fill="#f43f5e" opacity="0.16" stroke="#f43f5e" stroke-width="4"/>
+  <text x="100" y="106" text-anchor="middle" font-size="86" font-weight="900" fill="#f43f5e" font-family="Segoe UI, Arial Rounded MT Bold, sans-serif">10</text>
+  <circle cx="52" cy="154" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="76" cy="154" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="100" cy="154" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="124" cy="154" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="148" cy="154" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="52" cy="178" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="76" cy="178" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="100" cy="178" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="124" cy="178" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="148" cy="178" r="8.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+</svg>

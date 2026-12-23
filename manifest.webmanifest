@@ -1,0 +1,16 @@
+{
+  "name": "Bé Khám Phá 3 Tuổi",
+  "short_name": "Khám Phá 3T",
+  "description": "25 chủ đề tráo thẻ tiếng Việt (663 thẻ), 5 trò chơi nhận biết không cần biết chữ và 88 âm thanh quanh bé giọng VieNeu-TTS.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffbeb",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
