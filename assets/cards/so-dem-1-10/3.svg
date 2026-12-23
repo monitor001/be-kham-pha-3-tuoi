@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <rect x="28" y="14" width="144" height="122" rx="28" fill="#eab308" opacity="0.16" stroke="#eab308" stroke-width="4"/>
-  <text x="100" y="106" text-anchor="middle" font-size="86" font-weight="900" fill="#eab308" font-family="Segoe UI, Arial Rounded MT Bold, sans-serif">3</text>
-  <circle cx="76" cy="166" r="8.5" fill="#eab308" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="100" cy="166" r="8.5" fill="#eab308" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="124" cy="166" r="8.5" fill="#eab308" stroke="#ffffff" stroke-width="2"/>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="300px" height="300px" viewBox="0 0 300 300" enable-background="new 0 0 300 300" xml:space="preserve">
+<path fill="#EF3838" d="M235.3,197.8c0,21.2-9.2,38.8-27.5,52.9c-16.9,13-36.3,19.5-58.1,19.5c-14.1,0-27.5-2.6-40.1-7.9
+	c-14.3-5.8-25-14-32-24.6c-4-6-7-12.6-9-19.7c-1.6-5.8-2.9-12.9-3.8-21.4h59.7c3.3,14.4,12.2,21.7,26.9,21.7c16.7,0,25-8.6,25-25.9
+	c0-11.8-6.4-19.2-19.1-22.1c-4.5-1-10.1-1.5-16.9-1.5l-15.9,0.2v-43.5h6.6c2.5,0,4.8,0,6.7-0.2c5.1-0.4,9.3-1.2,12.7-2.4
+	c8.7-3.3,13.1-10.1,13.1-20.4c0-13.5-5.4-20.3-16.2-20.3c-11.8,0-17.9,6.7-18.2,20H71c0.3-22.3,8.1-40,23.5-53.2
+	C109,36.5,127.5,30.3,150,30.3c19.4,0,36.1,5.5,50,16.6c15,12,22.4,27.5,22.4,46.5c0,21.3-10.2,37.4-30.5,48.4
+	C220.8,151.7,235.3,170.3,235.3,197.8z"/>
 </svg>

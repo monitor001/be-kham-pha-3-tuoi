@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <rect x="28" y="14" width="144" height="122" rx="28" fill="#22c55e" opacity="0.16" stroke="#22c55e" stroke-width="4"/>
-  <text x="100" y="106" text-anchor="middle" font-size="86" font-weight="900" fill="#22c55e" font-family="Segoe UI, Arial Rounded MT Bold, sans-serif">4</text>
-  <circle cx="64" cy="166" r="8.5" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="88" cy="166" r="8.5" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="112" cy="166" r="8.5" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="136" cy="166" r="8.5" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="300px" height="300px" viewBox="0 0 300 300" enable-background="new 0 0 300 300" xml:space="preserve">
+<path fill="#EF3838" d="M218.9,180.1V30.2h-57L54.5,183.3v44.8h105.8v42.1h58.6v-42.1h26.6v-48H218.9z M164.1,180.1h-48l47.3-75.2
+	h0.6L164.1,180.1L164.1,180.1z"/>
 </svg>

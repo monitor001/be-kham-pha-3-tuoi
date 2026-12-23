@@ -1,12 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <defs>
-    <radialGradient id="bg534" cx="50%" cy="46%" r="50%">
-      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <circle cx="100" cy="104" r="78" fill="url(#bg534)"/>
-  <circle cx="40" cy="36" r="7" fill="#fb923c" opacity="0.55"/>
-  <circle cx="146" cy="164" r="5.5" fill="#0f766e" opacity="0.45"/>
-  <text x="100" y="128" text-anchor="middle" font-size="108" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">📺</text>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="400px" height="400px" viewBox="0 0 400 400" enable-background="new 0 0 400 400" xml:space="preserve">
+<g>
+	<path fill="#D3D3D3" d="M363.7,173.9H38.6l19.5-13h289L363.7,173.9z"/>
+	<path fill="#ECEDE8" d="M361.5,173.9h-320c-4.5,0-8.2,3.7-8.2,8.2v61c0,4.5,3.7,8.2,8.2,8.2h320c4.5,0,8.2-3.7,8.2-8.2v-61
+		C369.6,177.5,366,173.9,361.5,173.9z M255.6,246.7h-108v-33.2h108.1v33.2H255.6z M255.6,208.6h-108v-33.2h108.1v33.2H255.6z"/>
+	<path fill="#E3B66A" d="M145,212.5H37.5v-30.2c0-3.4,2.8-6.2,6.2-6.2H145V212.5z"/>
+	<path fill="#E3B66A" d="M37.5,212.5H145v34.1H43.7c-3.4,0-6.2-2.8-6.2-6.2V212.5z"/>
+	<path fill="#E3B66A" d="M366.3,212.5H258.7v-36.4H360c3.4,0,6.2,2.8,6.2,6.2L366.3,212.5L366.3,212.5z"/>
+	<path fill="#E3B66A" d="M258.7,212.5h107.5v27.9c0,3.4-2.8,6.2-6.2,6.2H258.7V212.5z"/>
+	<path fill="#130E0E" d="M104.3,179.8H77c-2,0-3.7-1.6-3.7-3.7l0,0H108l0,0C108,178.1,106.3,179.8,104.3,179.8z"/>
+	<path fill="#130E0E" d="M104.9,216.2H77.6c-2,0-3.7-1.6-3.7-3.7l0,0h34.6l0,0C108.6,214.5,106.9,216.2,104.9,216.2z"/>
+	<path fill="#130E0E" d="M325.1,179.8h-27.3c-2,0-3.7-1.6-3.7-3.7l0,0h34.6l0,0C328.8,178.1,327.1,179.8,325.1,179.8z"/>
+	<path fill="#130E0E" d="M326.1,216.2h-27.3c-2,0-3.7-1.6-3.7-3.7l0,0h34.6l0,0C329.8,214.5,328.2,216.2,326.1,216.2z"/>
+	<path fill="#E3B66A" d="M46.8,251.2H64v3.7H46.8V251.2z"/>
+	<path fill="#E3B66A" d="M339.2,251.2h17.2v3.7h-17.2V251.2z"/>
+	<path fill="#BA935B" d="M339.2,251.2h17.2v1.8h-17.2V251.2z"/>
+	<path fill="#E3B66A" d="M361.7,283.1h-9.6l-9.6-28.3H353L361.7,283.1z"/>
+	<path fill="#B28D57" d="M346.5,266.4h-4.9l-5.3-15.2h4.7L346.5,266.4z"/>
+	<path fill="#E3B66A" d="M42.8,283.1h9.6l9.7-28.3H51.5L42.8,283.1z"/>
+	<path fill="#B28D57" d="M58,266.4h4.8l5.3-15.2h-4.7L58,266.4z"/>
+	<path fill="#BA935B" d="M37.5,211.9H145v1.2H37.5V211.9z"/>
+	<path fill="#BA935B" d="M258.7,211.9h107.5v1.2H258.7V211.9z"/>
+	<path fill="#6D6156" d="M147.8,213.5h108.1v33.2H147.8V213.5z"/>
+	<path fill="#6D6156" d="M147.6,175.4h108v33.2h-108V175.4z"/>
+	<path fill="#564D45" d="M248.8,213.5h7.1v33.2h-7.1V213.5z"/>
+	<path fill="#564D45" d="M147.8,213.5h7.1v33.2h-7.1V213.5z"/>
+	<path fill="#CEA365" d="M249,228.3h-94l-7.2,18.4h108.1L249,228.3z"/>
+	<path fill="#564D45" d="M248.6,175.4h7.1v33.2h-7.1V175.4z"/>
+	<path fill="#564D45" d="M147.6,175.4h7.1v33.2h-7.1V175.4z"/>
+	<path fill="#CEA365" d="M248.6,190.2h-93.8l-7.2,18.4h108L248.6,190.2z"/>
+	<path fill="#BA935B" d="M46.8,251.2H64v1.8H46.8V251.2z"/>
+</g>
 </svg>

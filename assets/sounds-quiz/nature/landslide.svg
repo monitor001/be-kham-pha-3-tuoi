@@ -1,12 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <defs>
-    <radialGradient id="bg717" cx="50%" cy="46%" r="50%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <circle cx="100" cy="104" r="78" fill="url(#bg717)"/>
-  <circle cx="43" cy="36" r="7" fill="#f472b6" opacity="0.55"/>
-  <circle cx="155" cy="164" r="5.5" fill="#0284c7" opacity="0.45"/>
-  <text x="100" y="128" text-anchor="middle" font-size="108" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🪨</text>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="400px" height="400px" viewBox="0 0 400 400" enable-background="new 0 0 400 400" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M36.6,111.1l4.3,9.2l20.1,11.8l15.9,5.2l8,13.2l2,13.6l13.8,10.6
+	l9.1-0.4l14.1,12.1l15.9,7.5l-2.3,13.6l24,19.2l26.9,2.9l22.1,20.2l11.8,21.5l-1.3,3.5l9.9,3.9l21,9.6l11.5,1l3.3,20.4l19.8,7.5
+	L299,345l20.8,12.5l23.4,5.8l7.7,8.7l0.3,8.8l10.6,5.6l9.7,13.7H0V79.6l30.7,17.3L36.6,111.1z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M0,110.3V79.6l30.7,17.3l5.9,14.3l4.3,9.2l20.1,11.8l15.9,5.2
+	l8,13.2l2,13.6l13.8,10.6l9.1-0.4l14.1,12.1l15.9,7.5l-2.3,13.6l24,19.2l26.9,2.9l22.1,20.2l11.8,21.5l-1.3,3.5l9.9,3.9l21,9.6
+	l11.5,1l3.3,20.4l19.8,7.5L299,345l20.8,12.5l23.4,5.8l7.7,8.7l0.3,8.8l10.6,5.6l9.7,13.7h-38.9l-11.5-16.5l-28.9-8.7l-10.6-22.1
+	l-13.5-23.1l-12.5,10.6l10.6,14.4l13.5,18.3l-28.9-17.3l-6.7-18.3l12.5-24l-17.3-4.8l-21.2-14.4l-1.9,13.5l-59.6,14.4l-1.9,34.6
+	l-9.6-34.6l23.7-16.4l-0.6-31.6h-31.7l-20.2-41.4l-1-23.1l-15.4-13.5l-34.6-2.9l9.6,55.8l-15.4-35.6L43.2,220l11.5-19.2l-1-27.9
+	l-16.4-18.3l-6.7,26.9L12.4,219l8.7-29.8l-8.7-74.1L0,110.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M5.1,241.7l9.2-6.4l-3.3,26.2L0,326v-131L5.1,241.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M125,288.7l33.5-6.5l-27,10.6l-3.5,34.1L125,288.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M39.2,336.9l5.3,14.1l14.7-56.4l5.9,41.7l-16.5,43.5L69.2,400H16.3
+	L39.2,336.9z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M89.2,261.1l-24.1,14.1l-18.8,6.5L44,310.6l-6-25.4l-5.9-9.4
+	l11.8-0.6L89.2,261.1z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M190.1,366.6l26.7-28l28.2-16.9l-21.2,24.7l-8.8,21.2l21.2,8.8
+	l-4.7,7.9l12.9-3.2l34.7,19H176.2L190.1,366.6z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M113.3,374.5l3.5-46.4l3.5,35.3l10,15.9L107.4,400H95.1
+	L113.3,374.5z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M79.5,204.2L72,214.6l2.7-14.3l23.5,1.7l13.3,13.3l-19-9.7
+	L79.5,204.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M60.4,379l3.1-15.2l16.6-13.5l13.5-0.7l15.9,7.2l-13-2L79,357.4
+	l-13.4,10.2L60.4,379z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M37.8,124.6l-7.1-27.7l5.9,14.3l4.3,9.2l20.1,11.8l15.9,5.2
+	L56,135.5L37.8,124.6z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M102.9,189.6l-14.1-0.5l-23.5,3.9l12.1-6.6L102.9,189.6z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M139.7,193.9l-2.3,13.6l-3.2-9.2l-10.4-11.9L139.7,193.9z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M174.3,232.8l-12.8-6.1l26.9,2.9L174.3,232.8z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M156.7,321.9l16.7-9.1l43-5.3L156.7,321.9z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M230.9,278.7l21,9.6l11.5,1l1.7,10.2l-10.8-5.7l-33.3-19
+	L230.9,278.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M265.4,364.3l-14.4-8.7l-6.7-18.3l12.4,17.8L265.4,364.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M319.9,357.5l23.4,5.8l7.7,8.7l0.3,8.8l10.6,5.6l-14.3-0.7
+	l-1.4-12.7l-5.9-4.1L319.9,357.5z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M227.7,234.7l-39.2-5.1l-39-12.5l-13.1-35.5l8.6-26.5l6.5-20.7
+	l38.7-15.2l41,3.8l9.3,20.8l29.3,19.9l-1,24.9L246.4,223L227.7,234.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M236,212.5l1.8-14l-9.6-6.3h17.9l16.4-13.7l2.7-13.1l-8-10.2
+	l12.6,8.5l-1,24.9L246.4,223l-18.7,11.7l-39.2-5.1l-39-12.5l-13.1-35.5l8.6-26.5l3,38.1l28.4,15.5l18.8-5.7l11.6,12.2L236,212.5z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M152.5,143.3l-1-9l38.7-15.2l41,3.8l9.3,20.8l-25.9-16.3l-20.3,3.3
+	l-1.4,1.8l7.1,3.3l11.2,7.8l-18.7,3.6l-30.7,1.3L152.5,143.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M239,157.9l-5.6,15.8V153l-14.8-14.8l37.3,21.8L239,157.9z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M199.2,169.2l18-2.5l8.1,7.4l-7.4-3.5l-19,6.7l-8.1,14.8l0.7-8.8
+	L199.2,169.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M172.8,157.2l-19.4,9.9l12-8.8L172.8,157.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M170.2,216.3l3.2,4.4l19.2,3.5l3.5-10l5.1,12l26-1.9l9.5-6.5l7,1.2
+	l16.2-16.8L246.4,223l-18.7,11.7l-39.2-5.1l-39-12.5l-13.1-35.5l13.7,30.3l8.3,3L170.2,216.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M101.4,125.2l25.3,10.5l3.1,22.5l-5.3,16l-19.4,0.2l-10-16.2
+	l-12.9-11.9l3.6-13.4L101.4,125.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M116,147l9.6,1.7l-2.9,1.9l-8.8-1.7l-4.3,2.9l1.4-4.5L116,147z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M97.6,146.7l-3.6-2.6l7.2-1.2l2.6-4.1l-1.7,6.5L97.6,146.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M106,162l9.3,4.5l10.3-4.8l3.1-12.3l1.2,8.7l-5.3,16l-14.7,0.2
+	l-4.7,0l-10-16.2l-12.9-11.9l2.3-8.6l3.7,9l8.4,7.9l6.7-0.5L106,162z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M101.7,133.8l-3.8-3.1l-7.9,0.2l11.5-5.7l25.3,10.5l-1,4.5
+	l-8.6-1.2l-11.7-7.9L101.7,133.8z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M99.5,161.2l3-1l1.5,7.9l7.7,4l1.6-2.1l3.2,1.9l6-0.1l6-9.3
+	l-3.9,11.7l-14.7,0.2l-4.7,0l-10-16.2l-12.9-11.9l1.1-4.3l1.1,4.6l4.1,3.6L99.5,161.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M280.8,230.8l8.6,8.8l-6,9.5l-14.6,2.1l-8.2-3v-15.7l11-6.4
+	L280.8,230.8z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M275.9,247.4l3.2-3.2l9-2.4l-4.7,7.4l-14.6,2.1l-8.2-3v-12.5l2.4,9
+	l5.4,2.4L275.9,247.4z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M263.1,231.1l8.5-5l9.2,4.7l4.3,4.4l-10.5-0.1l-0.6-3.2l-4.3-1.9
+	L263.1,231.1z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M280.7,279.7l17.6-5.2l19.4,9.6l1.7,17l-18.1,14.1l-8.5-1.3
+	l-13-0.3L264.3,291l5.1-8.9L280.7,279.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M304.2,307.7l11.1-3.5l-13.9,10.9l-8.5-1.3l-13-0.3L264.3,291
+	l5.1-8.9l0.4,11.5l6.5,4.8l10.7,11.1L304.2,307.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M285.8,278.1l12.5-3.7l19.4,9.6l0.5,5.2l-6.4,0.9l-4.1-4.6
+	l-12.8,0.7l-10.2-4.8L285.8,278.1z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#543913" d="M292.9,313.8l-13-0.3L264.3,291l2.6-4.5l1.1,8.9l10.3,14.2
+	L292.9,313.8z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M213.1,244l1.5-3.1l3,0l6.7,6.1l2.5,11.2l-2.6,2.6l-7.4-7.2
+	L213.1,244z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M216.9,253.7l-3.8-9.7l1.5-3.1l1,0l0.3,5.8l4.7,10.5L216.9,253.7z"
+	/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M224.4,247l2.5,11.2L220,243L224.4,247z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M301.7,326.1l2.8-2.4l5.7,1.9l1.9,6.3l-4,2.8l-4.6-4.8L301.7,326.1
+	z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M306.3,331.3l4.5,1.5l-2.8,1.9l-4.6-4.8l-1.7-3.8l1.4-1.2
+	L306.3,331.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M310.2,325.6l0.9,3.1l-3.8-2.1l-2.8-2.9L310.2,325.6z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M240.7,242.3l0.1-3.7l5.2-2.9l5.9,2.8l-0.6,4.9l-6.6,0.2
+	L240.7,242.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M247.6,242.4l4.1-2.3l-0.4,3.3l-6.6,0.2l-4-1.3l0.1-1.8
+	L247.6,242.4z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M246.1,235.7l2.9,1.4l-4.1,1.4l-4.1,0.1L246.1,235.7z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M261.8,270.5l2.6-1.1l4.8,0.2l3.1,2.6l-0.8,3.8l-7,1l-2.2-3
+	L261.8,270.5z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M264.1,271.2l-2.1,1l-0.3-1.7l2.6-1.1l4.8,0.2l1.5,1.3l-3.1-0.2
+	l-1.1,0.7L264.1,271.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M272,273l-0.6,2.9l-7,1l-2.2-3l-0.1-0.6l2.5,1.7l3.7-0.1L272,273z"
+	/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M313.4,346l4.4-1.8l8.1,0.3l5.3,4.4l-1.3,6.4l-11.8,1.7l-3.7-5.2
+	L313.4,346z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M317.5,347.2l-3.6,1.6l-0.5-2.9l4.4-1.8l8.1,0.3l2.6,2.2l-5.3-0.3
+	l-1.9,1.2L317.5,347.2z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M330.9,350.3l-1,5l-11.8,1.7l-3.7-5.2l-0.2-0.9l4.2,2.9l6.3-0.1
+	L330.9,350.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#795D2E" d="M42.4,109.3l4.4-1.8l8.1,0.3l5.3,4.4l-1.3,6.4L47,120.3l-3.7-5.2
+	L42.4,109.3z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#8F713E" d="M46.4,110.6l-3.6,1.6l-0.5-2.9l4.4-1.8l8.1,0.3l2.6,2.2l-5.3-0.3
+	l-1.9,1.2L46.4,110.6z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#66491F" d="M59.8,113.7l-1,5L47,120.3l-3.7-5.2l-0.2-0.9l4.2,2.9l6.3-0.1
+	L59.8,113.7z"/>
 </svg>

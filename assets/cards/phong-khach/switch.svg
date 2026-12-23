@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <defs>
-    <radialGradient id="bg552" cx="50%" cy="46%" r="50%">
-      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <circle cx="100" cy="104" r="78" fill="url(#bg552)"/>
-  <circle cx="34" cy="36" r="7" fill="#fb923c" opacity="0.55"/>
-  <circle cx="160" cy="164" r="5.5" fill="#0f766e" opacity="0.45"/>
-  <text x="100" y="128" text-anchor="middle" font-size="108" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🦚</text>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="400px" height="400px" viewBox="0 0 400 400" enable-background="new 0 0 400 400" xml:space="preserve">
+<path fill="#ACB0B5" d="M124,355.8h-11.8v-314H124V355.8z"/>
+<path fill="#F3F3F5" d="M124,355.8h163.8v-314H124V355.8z"/>
+<path fill="#ACB0B5" d="M164,279.1h6.2V118.5H164V279.1z"/>
+<path fill="#E7E8EA" d="M253.8,279.1h-83.6V118.5h83.6L253.8,279.1L253.8,279.1z"/>
+<path fill="#ACB0B5" d="M183.7,142.7v112.1h48.9L200.8,152L183.7,142.7z"/>
+<path fill="#D9DADD" d="M232.6,142.7h-48.9l17.1,9.3l31.8,102.8L249.7,152L232.6,142.7z"/>
+<path fill="#FFFFFF" d="M183.7,254.8h48.9L249.7,152h-48.9L183.7,254.8z"/>
+<path fill="#EF2B2B" d="M236.6,161.7c0,1.5-1.2,2.7-2.7,2.7h-19.1c-1.5,0-2.7-1.2-2.7-2.7l0,0c0-1.5,1.2-2.7,2.7-2.7h19.1
+	C235.4,159,236.6,160.2,236.6,161.7L236.6,161.7z"/>
 </svg>

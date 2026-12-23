@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <rect x="28" y="14" width="144" height="122" rx="28" fill="#8b5cf6" opacity="0.16" stroke="#8b5cf6" stroke-width="4"/>
-  <text x="100" y="106" text-anchor="middle" font-size="86" font-weight="900" fill="#8b5cf6" font-family="Segoe UI, Arial Rounded MT Bold, sans-serif">8</text>
-  <circle cx="64" cy="154" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="88" cy="154" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="112" cy="154" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="136" cy="154" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="64" cy="178" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="88" cy="178" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="112" cy="178" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="136" cy="178" r="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="300px" height="300px" viewBox="0 0 300 300" enable-background="new 0 0 300 300" xml:space="preserve">
+<path fill="#EF3838" d="M198.1,138.6c15.1-11.8,22.6-26.4,22.6-43.9c0-19.1-7.1-34.8-21.4-47c-13.5-11.6-30-17.4-49.3-17.4
+	c-19.5,0-36,5.9-49.4,17.5C86.4,60.1,79.4,75.9,79.4,95.3c0,17.5,7.5,31.9,22.6,43.3C77.7,149,65.6,168.5,65.6,197
+	c0,21.6,8.9,39.4,26.7,53.6c16.6,13.1,35.9,19.7,58,19.7c22,0,41.2-6.6,57.7-19.7c17.6-14.1,26.4-32,26.4-53.6
+	C234.4,168.3,222.3,148.9,198.1,138.6z M150.3,78c13.9,0,20.9,6.9,20.9,20.6c0,14.6-7.2,22-21.5,22c-13.9,0-20.9-7.1-20.9-21.4
+	C128.8,85.1,136,78,150.3,78z M168.5,210.3c-4.9,5.4-10.7,8.1-17.5,8.1c-17.5,0-26.2-8.8-26.2-26.5c0-17.5,8.4-26.2,25.3-26.2
+	c16.9,0,25.3,8.8,25.3,26.5C175.3,199.1,173,205.1,168.5,210.3z"/>
 </svg>
