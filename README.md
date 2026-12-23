@@ -12,3 +12,19 @@
 
 - Toàn bộ **751 hình ảnh minh họa SVG** được tạo nguyên bản.
 - Toàn bộ **751 file âm thanh MP3 tiếng Việt** được tổng hợp mới bằng **VieNeu-TTS v3 Turbo** (giọng `ngoc_huyen`, 24 kHz mono).
+
+## Ảnh thẻ AI chân thực (FLUX-1-schnell)
+
+- **634/663 thẻ** đang hiển thị ảnh nhiếp ảnh chân thực tạo bằng `black-forest-labs/FLUX-1-schnell` qua DeepInfra: JPEG **1024×1024**, 4 bước suy luận, phong cách đời thật (không hoạt hình).
+- Ảnh lưu riêng tại `assets/cards-photo/<chủ đề>/<mã thẻ>.jpg`; **toàn bộ SVG gốc trong `assets/cards/` được giữ nguyên**. Danh sách thẻ dùng ảnh được sinh tự động vào `src/generated-photo-cards.js`; thẻ không có trong danh sách tiếp tục dùng SVG, và thẻ tự quay về SVG gốc nếu ảnh JPG không tải được.
+- **29 thẻ vẫn dùng SVG gốc có chủ ý:** 18 thẻ hình khối và 10 thẻ chấm (FLUX-1-schnell vẽ sai hình/đếm sai số chấm nên không dùng ảnh AI để tránh dạy sai), cùng thẻ cảm xúc “Lả lơi” (nhãn chưa phù hợp với trẻ 2–4 tuổi, cần chủ máy quyết định đổi hoặc bỏ).
+- Prompt: `scripts/photo-card-prompts.json`. Trạng thái/chi phí/seed từng ảnh: `scripts/photo-card-state.json`.
+
+Cài lại/thêm ảnh còn thiếu (khóa chỉ đặt trong biến môi trường, không ghi vào mã nguồn):
+
+```powershell
+$env:DEEPINFRA_API_KEY = '...'
+node scripts/generate-photo-cards.mjs                    # chỉ tạo ảnh còn thiếu, tự ghi manifest
+node scripts/generate-photo-cards.mjs --dry-run          # chỉ sinh prompt, không gọi API
+node scripts/generate-photo-cards.mjs --topics do-an --force --variant 2
+```

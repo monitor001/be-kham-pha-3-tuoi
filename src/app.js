@@ -1,4 +1,22 @@
 import { CATALOG } from './data/catalog.js';
+import { PHOTO_CARD_IDS } from './generated-photo-cards.js';
+
+// Thẻ có ảnh AI chân thực dùng JPG; thẻ chưa có hoặc cần sơ đồ chính xác tiếp tục dùng SVG gốc.
+const SVG_FALLBACKS = new Map();
+for (const topic of CATALOG.topics) {
+  for (const card of topic.cards) {
+    if (!PHOTO_CARD_IDS.has(card.id)) continue;
+    const photo = card.img.replace('assets/cards/', 'assets/cards-photo/').replace(/\.svg$/i, '.jpg');
+    SVG_FALLBACKS.set(new URL(photo, document.baseURI).href, new URL(card.img, document.baseURI).href);
+    card.img = photo;
+  }
+}
+document.addEventListener('error', (event) => {
+  const img = event.target;
+  if (!(img instanceof HTMLImageElement)) return;
+  const fallback = SVG_FALLBACKS.get(img.src);
+  if (fallback) img.src = fallback;
+}, true);
 
 const STORAGE_KEY = 'be-kham-pha-3t-v1';
 
