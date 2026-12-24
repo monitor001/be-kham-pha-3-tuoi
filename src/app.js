@@ -234,6 +234,7 @@ let activeGroup = 'all';
 let currentTopic = null;
 let currentCardIndex = 0;
 let seenCardIds = new Set();
+let suppressCardClickUntil = 0;
 
 function renderGroupFilters() {
   const row = document.getElementById('groupFilterRow');
@@ -276,18 +277,76 @@ function renderTopicGrid() {
   }
 }
 
+function populateTopicSelect() {
+  const sel = document.getElementById('fcTopicSelect');
+  if (!sel) return;
+  sel.innerHTML = '';
+  for (const t of CATALOG.topics) {
+    const opt = document.createElement('option');
+    opt.value = t.slug;
+    opt.textContent = `${t.emoji} ${t.vi}`;
+    sel.appendChild(opt);
+  }
+}
+
+function syncTopicControls() {
+  if (!currentTopic) return;
+  const sel = document.getElementById('fcTopicSelect');
+  if (sel) sel.value = currentTopic.slug;
+  document.getElementById('fcTopicEmoji').textContent = currentTopic.emoji;
+  document.getElementById('fcTopicTitle').textContent = currentTopic.vi;
+}
+
+function showTopic(topic, { cardIndex = 0 } = {}) {
+  if (!topic) return;
+  stopAutoFlip();
+  stopVoice();
+  currentTopic = topic;
+  currentCardIndex = Math.max(0, Math.min(cardIndex, topic.cards.length - 1));
+  seenCardIds = new Set();
+  syncTopicControls();
+  renderCardStrip();
+  renderCurrentCard(true);
+}
+
 function openTopic(slug) {
   const topic = CATALOG.topics.find((t) => t.slug === slug);
   if (!topic) return;
-  currentTopic = topic;
-  currentCardIndex = 0;
-  seenCardIds = new Set();
   document.getElementById('topicsBrowser').hidden = true;
   document.getElementById('flashcardStage').hidden = false;
-  document.getElementById('fcTopicEmoji').textContent = topic.emoji;
-  document.getElementById('fcTopicTitle').textContent = topic.vi;
-  renderCardStrip();
-  renderCurrentCard(true);
+  showTopic(topic, { cardIndex: 0 });
+}
+
+function switchTopic(slug, options = {}) {
+  const topic = CATALOG.topics.find((t) => t.slug === slug);
+  if (!topic || topic === currentTopic) return;
+  showTopic(topic, options);
+}
+
+function getAdjacentTopic(delta) {
+  const idx = CATALOG.topics.findIndex((t) => t.slug === currentTopic.slug);
+  const next = (idx + delta + CATALOG.topics.length) % CATALOG.topics.length;
+  return CATALOG.topics[next];
+}
+
+function moveCard(delta, { crossTopic = true, auto = false } = {}) {
+  if (!currentTopic) return;
+  if (!auto) stopAutoFlip();
+  const len = currentTopic.cards.length;
+  const next = currentCardIndex + delta;
+  if (next >= 0 && next < len) {
+    currentCardIndex = next;
+    renderCurrentCard(true);
+    return;
+  }
+  if (!crossTopic) {
+    currentCardIndex = ((next % len) + len) % len;
+    renderCurrentCard(true);
+    return;
+  }
+  const topic = getAdjacentTopic(delta > 0 ? 1 : -1);
+  showTopic(topic, { cardIndex: delta > 0 ? 0 : topic.cards.length - 1 });
+  showToast(`${topic.emoji} ${topic.vi}`);
 }
 
 function renderCardStrip() {
@@ -323,11 +382,18 @@ function renderCurrentCard(shouldSpeak) {
   void cardBtn.offsetWidth;
   cardBtn.classList.add('pop');
 
-  const stripBtns = document.querySelectorAll('#fcStrip .fc-mini');
-  stripBtns.forEach((b, i) => {
-    b.classList.toggle('active', i === currentCardIndex);
-    if (i === currentCardIndex) b.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-  });
+  const strip = document.getElementById('fcStrip');
+  const stripBtns = strip.querySelectorAll('.fc-mini');
+  stripBtns.forEach((b, i) => b.classList.toggle('active', i === currentCardIndex));
+  const activeBtn = stripBtns[currentCardIndex];
+  if (activeBtn) {
+    const stripRect = strip.getBoundingClientRect();
+    const btnRect = activeBtn.getBoundingClientRect();
+    const delta = btnRect.left - stripRect.left - (stripRect.width - btnRect.width) / 2;
+    if (typeof strip.scrollBy === 'function') {
+      strip.scrollBy({ left: delta, behavior: 'smooth' });
+    }
+  }
 
   seenCardIds.add(card.id);
   const needSeen = Math.min(5, currentTopic.cards.length);
@@ -359,25 +425,78 @@ document.getElementById('btnBackTopics').addEventListener('click', () => {
 });
 
 document.getElementById('btnFcPrev').addEventListener('click', () => {
-  stopAutoFlip();
-  currentCardIndex = (currentCardIndex - 1 + currentTopic.cards.length) % currentTopic.cards.length;
-  renderCurrentCard(true);
+  moveCard(-1);
 });
 
 document.getElementById('btnFcNext').addEventListener('click', () => {
-  stopAutoFlip();
-  currentCardIndex = (currentCardIndex + 1) % currentTopic.cards.length;
-  renderCurrentCard(true);
+  moveCard(1);
+});
+
+document.getElementById('fcTopicSelect')?.addEventListener('change', (e) => {
+  switchTopic(e.target.value, { cardIndex: 0 });
 });
 
 document.getElementById('fcCardBtn').addEventListener('click', () => {
-  if (!currentTopic) return;
+  if (!currentTopic || Date.now() < suppressCardClickUntil) return;
   const cardBtn = document.getElementById('fcCardBtn');
   cardBtn.classList.remove('pop');
   void cardBtn.offsetWidth;
   cardBtn.classList.add('pop');
   speakCard(currentTopic.cards[currentCardIndex]);
 });
+
+function setupCardSwipe() {
+  const cardBtn = document.getElementById('fcCardBtn');
+  if (!cardBtn) return;
+  let drag = null;
+
+  cardBtn.addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, t: Date.now(), axis: null };
+    try { cardBtn.setPointerCapture(e.pointerId); } catch { /* ignore */ }
+  });
+
+  cardBtn.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x;
+    const dy = e.clientY - drag.y;
+    if (!drag.axis) {
+      if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) drag.axis = 'x';
+      else if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) drag.axis = 'y';
+    }
+  });
+
+  const endDrag = (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x;
+    const dy = e.clientY - drag.y;
+    const elapsed = Date.now() - drag.t;
+    const horizontal = drag.axis === 'x' || (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2);
+    const threshold = Math.min(90, Math.max(42, cardBtn.clientWidth * 0.16));
+    const isSwipe = horizontal && Math.abs(dx) >= threshold && elapsed < 900;
+    drag = null;
+    try { cardBtn.releasePointerCapture(e.pointerId); } catch { /* ignore */ }
+    if (isSwipe) {
+      suppressCardClickUntil = Date.now() + 450;
+      moveCard(dx < 0 ? 1 : -1);
+    }
+  };
+
+  cardBtn.addEventListener('pointerup', endDrag);
+  cardBtn.addEventListener('pointercancel', (e) => {
+    if (drag && e.pointerId === drag.id) drag = null;
+  });
+
+  cardBtn.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      moveCard(-1);
+    } else if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      moveCard(1);
+    }
+  });
+}
 
 document.getElementById('btnAutoFlip').addEventListener('click', () => {
   const btn = document.getElementById('btnAutoFlip');
@@ -389,8 +508,7 @@ document.getElementById('btnAutoFlip').addEventListener('click', () => {
   btn.textContent = '⏸️ Dừng tráo';
   speakCard(currentTopic.cards[currentCardIndex]);
   autoFlipTimer = setInterval(() => {
-    currentCardIndex = (currentCardIndex + 1) % currentTopic.cards.length;
-    renderCurrentCard(true);
+    moveCard(1, { crossTopic: false, auto: true });
   }, 2600);
 });
 
@@ -973,5 +1091,7 @@ updateTopProgress();
 renderGroupFilters();
 renderTopicGrid();
 populateGameTopicSelect();
+populateTopicSelect();
+setupCardSwipe();
 renderSoundGroupPills();
 renderSoundExploreGrid();

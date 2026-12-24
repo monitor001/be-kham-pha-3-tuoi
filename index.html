@@ -4,12 +4,13 @@
   <script id="sieu-app-audio-rate-sync">(function(){var K='sieu-app-audio-rate',S='sieu-app-hoc-tap-settings-v1';function getRate(){try{var r=Number(localStorage.getItem(K));if(r>=0.5&&r<=1.8)return r;var o=JSON.parse(localStorage.getItem(S)||'null');var r2=Number(o&&o.audioRate);if(r2>=0.5&&r2<=1.8)return r2;}catch(e){}return 1;}var cur=getRate();window.__sieuAppAudioRate=cur;function skipUrl(u){return /instruments\/|\/beat\/|\/sfx\/|lullaby|music-box/i.test(String(u||''));}var OP=window.HTMLMediaElement&&HTMLMediaElement.prototype.play;if(OP){HTMLMediaElement.prototype.play=function(){try{var src=this.currentSrc||this.src||'';if(!skipUrl(src)){var r=getRate();if('preservesPitch'in this)this.preservesPitch=true;this.defaultPlaybackRate=r;this.playbackRate=r;}}catch(e){}return OP.apply(this,arguments);};}if(window.SpeechSynthesis&&SpeechSynthesis.prototype.speak){var OS=SpeechSynthesis.prototype.speak;SpeechSynthesis.prototype.speak=function(u){try{if(u&&typeof u==='object'){u.rate=getRate();}}catch(e){}return OS.apply(this,arguments);};}window.addEventListener('message',function(ev){if(ev&&ev.data&&ev.data.type==='sieu-app-audio-rate'){var r=Number(ev.data.rate);if(r>=0.5&&r<=1.8){cur=r;window.__sieuAppAudioRate=r;try{localStorage.setItem(K,String(r));}catch(e){}}}});window.addEventListener('storage',function(ev){if(!ev||ev.key===K||ev.key===S){cur=getRate();window.__sieuAppAudioRate=cur;}});})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <script>(function(){try{if(window.self!==window.top)document.documentElement.classList.add('is-embedded');}catch(e){document.documentElement.classList.add('is-embedded');}})();</script>
   <title>Bé Khám Phá 3 Tuổi — Tráo Thẻ, Nhận Biết &amp; Âm Thanh</title>
   <meta name="description" content="25 chủ đề tráo thẻ tiếng Việt (663 thẻ SVG nguyên bản), 5 trò chơi nhận biết cho trẻ 3 tuổi không cần biết chữ và 88 âm thanh quanh bé với giọng đọc VieNeu-TTS." />
   <meta name="theme-color" content="#f97316" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
   <header class="topbar">
@@ -56,12 +57,19 @@
           </div>
         </div>
 
+        <div class="fc-topic-bar">
+          <label class="fc-topic-label" for="fcTopicSelect">📚 Chủ đề</label>
+          <select id="fcTopicSelect" class="topic-select fc-topic-select" aria-label="Chọn chủ đề khác"></select>
+        </div>
+
+        <p class="fc-swipe-hint">👈 Vuốt ngang để đổi thẻ 👉</p>
+
         <div class="fc-viewer">
           <button class="nav-circle" id="btnFcPrev" type="button" aria-label="Thẻ trước">◀</button>
 
           <button class="fc-card" id="fcCardBtn" type="button" aria-label="Chạm để nghe đọc">
             <div class="fc-img-wrap">
-              <img id="fcImg" alt="" />
+              <img id="fcImg" alt="" draggable="false" />
             </div>
             <div class="fc-label-vi" id="fcLabelVi">Con mèo</div>
             <div class="fc-tap-hint">🔊 Chạm vào hình để nghe lại</div>
